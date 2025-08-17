@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Scraper</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">ScraperX</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#">Docs</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>🔍 Product Scraper</h1>
+    <p>Instantly scrape product details (name, price, rating) from your favorite<br> e-commerce sites.</p>
+  </section>
+
+  <!-- Scraper Form -->
+  <div class="container">
+    <div class="form">
+      <input type="text" id="url" placeholder="Enter e-commerce URL">
+      <button onclick="scrapeData()">Scrape</button>
+    </div>
+
+    <!-- Loading spinner -->
+    <div id="loading" class="loading hidden">Scraping data...</div>
+
+    <!-- Table View -->
+    <table id="resultTable" class="hidden">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price</th>
+          <th>Rating</th>
+        </tr>
+      </thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+
+    <!-- Card/Grid View -->
+    <div id="resultCards" class="result-cards hidden"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>⚡ Built with ❤️ by <strong>ScraperX</strong> | © 2025</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
